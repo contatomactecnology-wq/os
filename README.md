@@ -1,4 +1,4 @@
-# ordem-servico (endereço antigo)
+# os (endereço antigo)
 
-O app Ordens de Serviço mudou para https://mactecnology.com.br/os/ (repositório `os`).
-Este repositório só redireciona quem ainda abre o endereço antigo, como o APK instalado.
+O app Ordens de Serviço fica em https://mactecnology.com.br/ordem-servico/ (repositório `ordem-servico`).
+Este repositório só redireciona quem abre https://mactecnology.com.br/os/.
